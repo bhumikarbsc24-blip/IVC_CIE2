@@ -1,0 +1,5 @@
+print("Hello")
+print("My name is Bhumika")
+print("I am from class BSc")
+print("Section A")
+print("USN 123")
